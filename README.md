@@ -41,3 +41,17 @@ The UDP server responds to each message with a confirmation. Both programs use `
 Enter `exit` in the UDP client to stop the exchange.
 
 These examples bind to the local loopback address, so they are intended for testing on one computer.
+
+## Screenshots
+
+### TCP DNS lookup
+
+![TCP client resolving a domain](screenshots/tcp-client.jpeg)
+
+![TCP server response](screenshots/tcp-server.jpeg)
+
+### UDP message exchange
+
+![UDP client](screenshots/udp-client.png)
+
+![UDP server](screenshots/udp-server.png)
