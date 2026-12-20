@@ -234,7 +234,7 @@ For communication between two computers on a trusted local network, change `SERV
 
 ### Experiment 03 — TCP File Transfer Client Output
 
-![TCP File Transfer Client Output](TCP_CLIENT_OUTPUT.png)
+![TCP File Transfer Client Output](https://raw.githubusercontent.com/chopparishiva/CN_LAB/main/TCP_CLIENT_OUTPUT.png)
 
 ### Experiment 03 — TCP File Transfer Server Output
 
